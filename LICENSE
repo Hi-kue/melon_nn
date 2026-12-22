@@ -1,0 +1,87 @@
+MIT for Laurier Students License (MITL-1.0)
+
+Copyright (c) 2026 LSA (Laurier Student Association)
+
+Permission is hereby granted, free of charge, to any Laurier Student, as
+defined below, obtaining a copy of this software, source code, research,
+prose, documentation, benchmarks, datasets, weights, configurations, and
+associated files (the "Work"), to deal in the Work without restriction
+other than as stated in this license, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit Laurier Students to whom
+the Work is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (LAURIER STUDENTS ONLY) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to anyone who is not a Laurier Student is void.
+
+2. LAURIER STUDENTS ONLY AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant. No
+   license, permission, or right of any kind under copyright, patent, or
+   otherwise is granted to anyone who is not a Laurier Student, except
+   as stated in Section 2(c). All other rights are reserved.
+
+   (a) "Laurier Student" means an individual who, when obtaining a copy
+       of the Work, is registered in an undergraduate, graduate, diploma,
+       certificate, or exchange program at Wilfrid Laurier University
+       ("Laurier"), at any campus or online, whether full-time or
+       part-time. It includes a student on a co-op or internship term, or
+       on an approved leave, who remains registered in the program.
+
+   (b) Personal Grant. The license is granted to the individual student.
+       It does not extend to Laurier itself, or to any employer, client,
+       company, or other organization the student works for or belongs to,
+       even if that organization is owned or run by Laurier Students.
+
+   (c) Coursework Review. Laurier faculty, instructors, teaching
+       assistants, and staff may access, copy, and run the Work solely as
+       needed to supervise, grade, or review the academic work of a
+       Laurier Student who used it.
+
+   (d) After Leaving Laurier. A person who ceases to be a Laurier Student
+       keeps the rights granted here for the copies and versions of the
+       Work obtained while a Laurier Student, subject to this license,
+       but receives no rights in copies or versions obtained afterwards.
+       For distribution and sublicensing, recipients must be Laurier
+       Students at the time they receive the Work.
+
+   (e) No Pass-Through. No licensee may sublicense, transfer, sell, or
+       knowingly provide the Work, or any derivative work, dataset, or
+       weights derived from it, to anyone who is not a Laurier Student,
+       except as needed for Section 2(c). Merely hosting or publishing
+       the Work on a public repository or website, with this license
+       included, does not breach this section, but grants no rights to
+       visitors who are not Laurier Students.
+
+   (f) Tools and Services. A Laurier Student may use the Work with
+       third-party tools and services of their choice, including hosting,
+       development, and AI tools. That use grants the provider no license
+       or right to the Work beyond processing it for that student.
+
+   (g) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A licensee who cures an unintentional breach within 30
+       days of written notice has their rights reinstated. If any part of
+       Section 2 is held unenforceable, no license or right is granted to
+       anyone who is not a Laurier Student to the maximum extent
+       permitted by law, and all remaining provisions remain in full
+       effect.
+
+3. NO AFFILIATION.
+   This license is not issued, sponsored, or endorsed by Wilfrid Laurier
+   University. The university's name is used only to identify who may
+   receive the license.
+
+4. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.

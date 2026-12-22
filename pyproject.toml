@@ -1,0 +1,25 @@
+[project]
+authors = [
+    { name = "Hi-kue", email = "93727204+Hi-kue@users.noreply.github.com" },
+    { name = "Sun", email = "" },                                            # Add your email here, and change your name to your alias.
+    { name = "Cascino", email = "" },                                        # Add your email here, and change your name to your alias.
+    { name = "Prathish", email = "" },                                       # Add your email here, and change your name to your alias.
+]
+name = "melon-nn"
+# Everything listed here is read from melon.cfg (see setup.py).
+dynamic = [
+    "version",
+    "description",
+    "readme",
+    "license",
+    "classifiers",
+    "urls",
+    "requires-python",
+    "dependencies",
+    "optional-dependencies",
+    "scripts",
+]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"

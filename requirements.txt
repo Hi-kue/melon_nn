@@ -1,0 +1,13 @@
+# General Dependencies
+pydantic
+pydantic-settings
+python-dotenv
+
+# NN Dependencies
+pytorch
+numpy
+sympy
+
+# Dev Dependencies (If required)
+ruff
+pytest
