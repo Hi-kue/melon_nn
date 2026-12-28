@@ -4,7 +4,7 @@
 # *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
 # This script removes build and cache artifacts from
 # the whole codebase, or only from the directories you
-# name (e.g. src, tests, src/melon_nn). It never enters
+# name (e.g. src, tests, src/melon). It never enters
 # version control, virtual environment or dependency
 # directories (NON_ARTIFACT_SEARCH_DIRS), and it never
 # touches anything outside the codebase.
@@ -49,7 +49,7 @@ usage() {
     info "Dirs:"
     info "  (none), all, .      Clean the whole codebase (default)"
     info "  <dir>               Clean only inside <dir>, relative to the codebase root"
-    info "                      or the current directory (e.g. src, tests, src/melon_nn)"
+    info "                      or the current directory (e.g. src, tests, src/melon)"
     info "Options:"
     info "  --dry-run           List directories that would be deleted without removing them"
     info "  --yes, -y           Skip confirmation prompt"
@@ -57,7 +57,7 @@ usage() {
     info "Examples:"
     info "  ./scripts/clean.sh --dry-run"
     info "  ./scripts/clean.sh src tests --yes"
-    info "  ./scripts/clean.sh src/melon_nn -y"
+    info "  ./scripts/clean.sh src/melon -y"
 }
 
 resolve_scan_root() {

@@ -1,4 +1,4 @@
-from melon_nn import main
+from melon.cli import main
 
 
 def test_main_runs(capsys):

@@ -1,9 +1,9 @@
 [project]
 authors = [
     { name = "Hi-kue", email = "93727204+Hi-kue@users.noreply.github.com" },
-    { name = "Sun", email = "" },                                            # Add your email here, and change your name to your alias.
-    { name = "Cascino", email = "" },                                        # Add your email here, and change your name to your alias.
-    { name = "Prathish", email = "" },                                       # Add your email here, and change your name to your alias.
+    { name = "Sun" },                                            # Add your email here, and change your name to your alias.
+    { name = "Cascino" },                                        # Add your email here, and change your name to your alias.
+    { name = "Prathish" },                                       # Add your email here, and change your name to your alias.
 ]
 name = "melon-nn"
 # Everything listed here is read from melon.cfg (see setup.py).

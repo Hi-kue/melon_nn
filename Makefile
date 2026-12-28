@@ -33,7 +33,7 @@ Usage: make <command> [DIRS="src tests"] [ARGS="--dry-run"]
 Project:
   setup            Unblock scripts and install dependencies (dev included).
   dev              Clean, format, test, build, then run Melon.
-  run              Run Melon from main.py, src/main.py or melon-nn (accepts ARGS).
+  run              Run Melon from src/melon/cli.py (accepts ARGS).
   build            Clean, format, test, then build into dist/.
   clean            Remove build and cache artifacts, after a prompt
   				   (accepts DIRS and ARGS, ARGS=--yes skips the prompt).

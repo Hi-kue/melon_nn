@@ -92,8 +92,12 @@ You need [Python](https://www.python.org/) 3.13 or newer, [uv](https://docs.astr
 
 ```
 src/
-  main.py           Starting point for `make run`.
-  melon_nn/         The Melon package, where the network will live.
+  melon/
+    cli.py          The main script, started by `make run`.
+    melon.ipynb     The same process as a notebook, shown step by step.
+    nn/             The layers of the neural network.
+    train/          Batching, the training loop and metrics.
+    utils/imgpp/    Image preprocessing.
 tests/              Tests.
 scripts/            The scripts behind the make commands.
 melon.cfg           Project details, dependencies and tool settings.

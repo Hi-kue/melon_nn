@@ -2,11 +2,8 @@
 
 # README
 # *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
-# This script runs Melon NN with uv. It picks the
-# first entry point it finds, in this order:
-#   1. main.py         (root of the codebase)
-#   2. src/main.py
-#   3. melon-nn        (the package command, melon_nn:main)
+# This script runs Melon NN with uv, through the
+# melon-nn command (main in src/melon/cli.py).
 # Any extra arguments are passed on to Melon.
 #
 # Current File: run.sh
@@ -24,7 +21,7 @@ set -eo pipefail
 
 usage() {
     info "Usage: ./scripts/run.sh [args...]"
-    info "Runs main.py, then src/main.py, then the melon-nn command (first one found)."
+    info "Runs the melon-nn command (main in src/melon/cli.py)."
     info "Examples:"
     info "  ./scripts/run.sh"
     info "  ./scripts/run.sh --epochs 10"
@@ -38,14 +35,7 @@ main() {
 
     cd "$ROOT_DIR"
 
-    local cmd
-    if [[ -f main.py ]]; then
-        cmd=(uv run python main.py)
-    elif [[ -f src/main.py ]]; then
-        cmd=(uv run python src/main.py)
-    else
-        cmd=(uv run melon-nn)
-    fi
+    local cmd=(uv run melon-nn)
 
     info "Running Melon: ${cmd[*]} $*"
     "${cmd[@]}" "$@"

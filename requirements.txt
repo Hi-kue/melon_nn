@@ -4,7 +4,7 @@ pydantic-settings
 python-dotenv
 
 # NN Dependencies
-pytorch
+torch
 numpy
 sympy
 
