@@ -1,0 +1,68 @@
+# Compiled Output(s)
+dist
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Python Tooling
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+
+# Editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Data
+.data
+/files
+
+# Melon References
+# 
+# NOTE: 
+# Datsets should never be commited into the
+# codebase, only guides and example manifest
+# or dvc (data version control) files (.dvc).
+# Check dataset README.md file for more
+# information on this.
+src/datasets/**
+!src/datasets/*.dvc
+!src/datasets/*.md
+!src/datasets/.gitkeep
+!/src/datasets/manifest.example.jsonc
+
+# Environment
+.env
+*.env
+*.env.*
+!.env.sample
+!.env.development
+!.env.example
+
+# Secrets
+*.pem
+
+# Other
+tmp/

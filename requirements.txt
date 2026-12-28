@@ -3,6 +3,7 @@ pydantic
 pydantic-settings
 python-dotenv
 
+
 # NN Dependencies
 torch
 numpy
