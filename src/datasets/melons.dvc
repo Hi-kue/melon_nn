@@ -1,0 +1,6 @@
+outs:
+- md5: 9f4a39c5dce7e9a2f7910c4ab13a2ab0.dir
+  size: 407206279
+  nfiles: 2405
+  hash: md5
+  path: melons

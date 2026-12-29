@@ -47,11 +47,11 @@ logs
 # or dvc (data version control) files (.dvc).
 # Check dataset README.md file for more
 # information on this.
-src/datasets/**
-!src/datasets/*.dvc
-!src/datasets/*.md
-!src/datasets/.gitkeep
-!/src/datasets/manifest.example.jsonc
+src/datasets/?*
+!src/datasets/**/*.dvc
+!src/datasets/**/*.md
+!src/datasets/**/*.gitkeep
+!src/datasets/**/*.csv
 
 # Environment
 .env
