@@ -25,6 +25,10 @@ ENABLE := $(call SCRIPT,enable)
 DIRS ?=
 ARGS ?=
 
+# NOTE
+# The dataset folder that DVC tracks and stores in R2.
+DATA := src/datasets/melons
+
 .DEFAULT_GOAL := help
 
 define HELP_TEXT
@@ -46,11 +50,15 @@ Quality:
   format           Format with ruff (writes changes).
   check            Lint and check formatting without writing (for CI).
 
+Data:
+  dvc-run          Record dataset changes with DVC, then push them to R2.
+  dvc-push         Push the recorded dataset to R2 (doesn't record changes).
+
 Other:
   help             Show this message.
 endef
 
-.PHONY: help setup dev run build clean install upgrade test lint format check
+.PHONY: help setup dev run build clean install upgrade test lint format check dvc-run dvc-push
 
 help:
 	$(info $(HELP_TEXT))
@@ -92,3 +100,10 @@ format:
 check:
 	uv run --extra dev ruff check
 	uv run --extra dev ruff format --check
+
+dvc-run:
+	uv run dvc add $(DATA)
+	$(MAKE) dvc-push
+
+dvc-push:
+	uv run dvc push

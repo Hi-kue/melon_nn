@@ -86,6 +86,8 @@ You need [Python](https://www.python.org/) 3.13 or newer, [uv](https://docs.astr
 | `make check` | Checks linting and formatting without changing files. |
 | `make format` | Formats the code. |
 | `make clean` | Removes build and cache files, after asking first. |
+| `make dvc-run` | Records dataset changes with DVC, then pushes them to R2. |
+| `make dvc-push` | Pushes the recorded dataset to R2, without recording changes. |
 | `make help` | Lists every command. |
 
 ## Project Structure
