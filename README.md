@@ -12,13 +12,15 @@ The goal is to learn how neural networks work by building one, including the for
 
 ## Table of Contents
 
-- [What Melon Looks For](#what-melon-looks-for)
-- [How It Works](#how-it-works)
-- [Getting Started](#getting-started)
-- [Commands](#commands)
-- [Project Structure](#project-structure)
-- [Roadmap](#roadmap)
-- [License](#license)
+- [Melon Neural Network (MNN)](#melon-neural-network-mnn)
+  - [Table of Contents](#table-of-contents)
+  - [What Melon Looks For](#what-melon-looks-for)
+  - [How It Works](#how-it-works)
+  - [Getting Started](#getting-started)
+  - [Commands](#commands)
+  - [Project Structure](#project-structure)
+  - [Roadmap](#roadmap)
+  - [License](#license)
 
 ## What Melon Looks For
 
